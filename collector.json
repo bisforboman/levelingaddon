@@ -3,7 +3,7 @@
   // Data derived from it is GPLv3; see README.md.
   "questieDb": {
     "repository": "https://github.com/Questie/QuestieDB",
-    "commit": "4dbb82440a27856f8dccf57094a5d792cdc7cc9b"
+    "commit": "54d315cd7d166b44677f3b8ef82c86ddc5bad61b"
   },
 
   // Flight points and flight times (#16): Data/Taxi.lua of this repository, GPL-3.0-or-later,
