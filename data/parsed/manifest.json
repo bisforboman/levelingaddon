@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "source": {
     "repository": "https://github.com/Questie/QuestieDB",
-    "commit": "4dbb82440a27856f8dccf57094a5d792cdc7cc9b",
+    "commit": "a1609f100a95be0be94f5519294d1b5d81659a69",
     "flavor": "Forever",
     "license": "GPL-3.0"
   },
   "counts": {
-    "quests": 5914,
-    "questRelations": 4308,
-    "npcs": 7443,
-    "objects": 1185,
-    "items": 4041,
-    "zones": 133
+    "quests": 6134,
+    "questRelations": 4554,
+    "npcs": 7693,
+    "objects": 1389,
+    "items": 4175,
+    "zones": 151
   }
 }
