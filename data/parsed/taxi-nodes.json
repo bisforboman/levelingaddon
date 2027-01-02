@@ -61,7 +61,7 @@
 {"id":79,"name":"Marshal's Refuge, Un'Goro Crater","map":1,"x":-6113.82,"y":-1142.7,"npcId":10583,"npcName":"Gryfe","uiMapId":1449,"mapX":45.23,"mapY":5.83},
 {"id":80,"name":"Ratchet, The Barrens","map":1,"x":-894.59,"y":-3773.01,"npcId":16227,"npcName":"Bragok","uiMapId":1413,"mapX":63.08,"mapY":37.16},
 {"id":559,"name":"Summit of Eternity, Mount Hyjal","map":1,"x":5283.19,"y":-3306.7},
-{"id":3203,"name":"Rog'mar, Riverglades","faction":"Horde","map":0,"x":-7923.74,"y":-4782.96},
+{"id":3203,"name":"Rog'mar, Riverglades","faction":"Horde","map":0,"x":-7923.74,"y":-4782.96,"npcId":255993,"npcName":"Grakna","uiMapId":2548,"mapX":59.58,"mapY":45.12},
 {"id":3242,"name":"Tainted Foothills, Mount Hyjal","map":1,"x":4393.52,"y":-2836.35},
-{"id":3276,"name":"Farholde Keep, Riverglades","faction":"Alliance","map":0,"x":-9104.1,"y":-4830.47}
+{"id":3276,"name":"Farholde Keep, Riverglades","faction":"Alliance","map":0,"x":-9104.1,"y":-4830.47,"npcId":257087,"npcName":"Gretchen Mayberry","uiMapId":2548,"mapX":60.62,"mapY":81.51}
 ]
